@@ -1,0 +1,12 @@
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+ucimlrepo
+torch
+transformers
+datasets
+evaluate
+rouge-score
+nltk
