@@ -1,12 +1,26 @@
-numpy
-pandas
-scikit-learn
-matplotlib
-seaborn
-ucimlrepo
-torch
-transformers
-datasets
-evaluate
-rouge-score
-nltk
+```text
+# Core Scientific & Tabular Stack (Tasks A1, A2, A3, B1, B2, B3, C1, C2, C3)
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.10.0
+scikit-learn>=1.3.0
+ucimlrepo>=0.0.6
+
+# Visualization & Reporting Figures (300 DPI EDA & Results Plots)
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Natural Language Processing & Summarization (Tasks B1, B2, B3, C2)
+nltk>=3.8.0
+rouge-score>=0.1.2
+transformers>=4.35.0
+datasets>=2.14.0
+torch>=2.0.0
+
+# Computer Vision & Image Feature Extraction (Tasks C1, C3)
+scikit-image>=0.21.0
+Pillow>=10.0.0
+
+# Notebook Execution Environment
+jupyter>=1.0.0
+ipykernel>=6.25.0
