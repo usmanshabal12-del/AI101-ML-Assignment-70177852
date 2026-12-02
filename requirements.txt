@@ -1,4 +1,4 @@
-```text
+
 # Core Scientific & Tabular Stack (Tasks A1, A2, A3, B1, B2, B3, C1, C2, C3)
 numpy>=1.24.0
 pandas>=2.0.0
