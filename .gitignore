@@ -1,9 +1,40 @@
-data/
-*.pt
-*.h5
-*.pkl
-*.csv
-*.zip
+# Python & Jupyter Artifacts
 __pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
 .ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Virtual Environments
 venv/
+env/
+.venv/
+
+# Downloaded Datasets & Local Caches (Re-fetched automatically by notebooks)
+data/
+*/data/
+*.zip
+*.tar.gz
+*.NNA
+*.csv
+*.parquet
+scikit_learn_data/
+
+# LaTeX / Overleaf Intermediate Build Files (Keep only final .pdf reports)
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# OS & Editor Metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
