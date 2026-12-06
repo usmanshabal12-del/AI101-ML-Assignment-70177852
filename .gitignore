@@ -15,12 +15,27 @@ env/
 # Downloaded Datasets & Local Caches (Re-fetched automatically by notebooks)
 data/
 */data/
+datasets/
+flickr8k/
 *.zip
 *.tar.gz
 *.NNA
 *.csv
+*.tsv
 *.parquet
 scikit_learn_data/
+
+# Model Checkpoints, Cached Features & Tokenizer Artifacts
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.model
+*.vocab
+spm_train.txt
+results/
+logs/
+wandb/
 
 # LaTeX / Overleaf Intermediate Build Files (Keep only final .pdf reports)
 *.aux
